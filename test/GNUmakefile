@@ -135,10 +135,10 @@ endif
 # Docker image (integration testing)
 ################################################################################
 
-ARCH_DATE=2026.11.01
+ARCH_DATE=2026.12.01
 ARCH_TAR_FN=archlinux-bootstrap-$(ARCH_DATE)-x86_64.tar.zst
 ARCH_TAR_URL=https://archive.archlinux.org/iso/$(ARCH_DATE)/$(ARCH_TAR_FN)
-ARCH_TAR_SHA256=655bc99849b80859173fa39338a6c910185e952173f6a1a61526cfa34ab8339c
+ARCH_TAR_SHA256=9aae9261f3cbbbec396f73ca0173834f0f451e33679ad753f1a80a0dec7eeb0c
 ARCH_TAR_DIR=$(TMP)/arch
 ARCH_TAR=$(ARCH_TAR_DIR)/$(ARCH_TAR_FN)
 
